@@ -1,4 +1,4 @@
-The config can be found at `config/entity-particles.conf`. After modifying it, runs the command `/sponge plugins reload`.
+The config can be found at `config/entity-particles.conf`. After modifying it, run the command `/sponge plugins reload`.
 
 To specify items in `particles.<particleID>.item` use the normal minecraft IDs like `minecraft:dirt`, mod specific items `<modID>:<itemID>` or an item saved with [ByteItems](https://ore.spongepowered.org/RandomByte/ByteItems) `byte-items:<itemId>`.
 

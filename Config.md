@@ -1,7 +1,10 @@
+The config can be found at `config/entity-particles.conf`. After modifying it, runs the command `/sponge plugins reload`.
+
+To specify items in `particles.<particleID>.item` use the normal minecraft IDs like `minecraft:dirt`, mod specific items `<modID>:<itemID>` or an item saved with [ByteItems](https://ore.spongepowered.org/RandomByte/ByteItems) `byte-items:<itemId>`.
+
 ```
 blocked-entities=[
-    "minecraft:player",
-    "minecraft:sheep"
+    "minecraft:player"
 ]
 particles {
     love {
@@ -15,9 +18,9 @@ particles {
                 }
                 # Supported by redstone dust
                 color {
-                    x=0
-                    y=0
-                    z=0
+                    x=1
+                    y=1
+                    z=1
                 }
                 # In ticks(20 ticks = 1 second)
                 interval=20
@@ -36,33 +39,18 @@ particles {
             }
         ]
         glowing=false
-        item {
-            ContentVersion=1
-            Count=1
-            ItemType="minecraft:blaze_rod"
-            UnsafeDamage=0
-        }
+        item="byte-items:a"
         item-description="Right click an entity to apply this effect"
         item-enchanted=true
     }
 }
+# Ignore the 'glowing' and 'effects' setting.
 remover-item {
-    ContentVersion=1
-    Count=1
-    ItemType="minecraft:bone"
-    UnsafeDamage=0
-    UnsafeData {
-        HideFlags=1
-        display {
-            Name="§6Particles remover"
-        }
-        ench=[
-            {
-                id=18
-                lvl=1
-            }
-        ]
-    }
+    display-name="Particles remover"
+    effects=[]
+    glowing=false
+    item="minecraft:bone"
+    item-description=""
+    item-enchanted=true
 }
-
 ```

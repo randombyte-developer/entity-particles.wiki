@@ -1,4 +1,4 @@
-Note: `/ep` and `/particles` is an alias for `/entityParticles`
+Note: `/ep` and `/particles` are aliases for `/entityParticles`
 
 ## Normal commands
 

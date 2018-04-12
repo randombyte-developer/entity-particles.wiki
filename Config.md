@@ -2,6 +2,8 @@ The config can be found at `config/entity-particles.conf`. After modifying it, r
 
 To specify items in `particles.<particleID>.item` use the normal minecraft IDs like `minecraft:dirt`, mod specific items `<modID>:<itemID>` or an item saved with [ByteItems](https://ore.spongepowered.org/RandomByte/ByteItems) `byte-items:<itemId>`.
 
+You can use these particles: https://pastebin.com/4hhgNUjd
+
 ```
 blocked-entities=[
     "minecraft:player"
@@ -39,7 +41,7 @@ particles {
             }
         ]
         glowing=false
-        item="byte-items:a"
+        item="byte-items:testItem3"
         item-description="Right click an entity to apply this effect"
         item-enchanted=true
     }

@@ -6,7 +6,7 @@ Command | Permission | Description
 --- | --- | ---
 `/ep newConfig <id>` | `entity-particles.new-config` | Generates a new config node for a particle with the given `id`
 `/ep give [player] <id>` | `entity-particles.give` | Gives the player or yourself the specified particle effect item
-`/ep removeritem give [player]` | `entity-particles.give` | Gives the player or yourself the remover item
+`/ep removeritem give [player]` | `entity-particles.remover-item.give` | Gives the player or yourself the remover item
 
 ## Internal commands:
 
